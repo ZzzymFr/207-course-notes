@@ -1,0 +1,63 @@
+@startuml
+skinparam dpi 150
+skinparam classAttributeIconSize 0
+hide empty members
+
+class Library {
+  + login(memberNumber : String) : Member
+}
+class Catalogue {
+  + find(catalogueNumber : String) : Item
+  + add(item : Item) : void
+}
+abstract class Item {
+  - title : String
+  - catalogueNumber : String
+  + getTitle() : String
+  + getCatalogueNumber() : String
+}
+class ReferenceItem
+interface Borrowable {
+  + borrow(member : Member, today : LocalDate) : Loan
+  + placeHold(member : Member) : Hold
+}
+class LendingItem {
+  - loanPeriodDays : int
+  + isOnLoan() : boolean
+  + borrow(member : Member, today : LocalDate) : Loan
+  + placeHold(member : Member) : Hold
+}
+class Loan {
+  - dueDate : LocalDate
+}
+class Hold
+class Member {
+  - memberNumber : String
+  - lateFee : BigDecimal
+  + placeHold(item : Borrowable) : Hold
+  + clearLateFee() : void
+}
+class Librarian {
+  + addItem(item : Item, catalogue : Catalogue) : void
+  + waiveLateFee(member : Member) : void
+}
+
+Library "1" -- "1" Catalogue
+Library "1" -- "0..*" Member : indexes by member number
+Catalogue "1" -- "0..*" Item : indexes by catalogue number
+Item <|-- ReferenceItem
+Item <|-- LendingItem
+Borrowable <|.. LendingItem
+LendingItem "1" -- "0..1" Loan : current loan
+Loan "0..*" --> "1" Member : borrower
+LendingItem "1" -- "0..*" Hold : pending holds
+Hold "0..*" --> "1" Member : requested by
+Librarian ..> Catalogue
+Librarian ..> Member
+Member ..> Borrowable
+
+note right of LendingItem
+  Loan period in days
+  Book = 21, DVD = 7
+end note
+@enduml

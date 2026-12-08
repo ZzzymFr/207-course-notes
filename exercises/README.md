@@ -53,14 +53,14 @@ exercises inline.
 | [ex07-equality](ex07-equality/src/main/java/Point.java) | 2. Classes in Java | `toString`, `equals`, `hashCode` | tests |
 | [ex08-comparable](ex08-comparable/src/main/java/Word.java) | 2. Classes in Java | `Comparable` / `compareTo` | tests |
 | [ex09-instance-counter](ex09-instance-counter/src/main/java/Robot.java) | 2. Classes in Java | static vs. instance fields | tests |
-| [UML ↔ Java questions](../03-relationships-between-classes.md#exercises)<br>(starter: [vehicles-uml-starter.puml](../plantuml/exercises/vehicles-uml-starter.puml)) | 3. Relationships between Classes | reading and writing UML class diagrams | self-check (answers in the notes) |
+| [UML ↔ Java questions](../03-relationships-between-classes.md#exercises)<br>(starter: [vehicles-uml-starter.puml](../plantuml/exercises/vehicles-uml-starter.puml), [solution](design-solutions.md#chapter-3--reading-and-writing-uml)) | 3. Relationships between Classes | reading and writing UML class diagrams | self-check (answers in the notes) |
 | [ex10-swing](ex10-swing/src/main/java/CounterPanel.java) | 4. GUIs with Swing | button clicks (`ActionListener`) | tests |
 | [ex10-swing](ex10-swing/src/main/java/RegistrationForm.java) | 4. GUIs with Swing | matching a layout | by eye (see §4.4; why in §4.5) |
 | [ex11-number-triangle](ex11-number-triangle/src/main/java/NumberTriangle.java) | APIs, JSON, and Files | reading a file into objects | tests |
 | [ex12-gotchas](ex12-gotchas/src/main/java/Gotchas.java) | 5. Java Gotchas and Subtleties | shadowing, array copy, autoboxing | tests |
 | [ex13-generics](ex13-generics/src/main/java/Box.java) | 6. Generics | custom generic class, bounded type parameter | tests |
 | [ex14-iterator](ex14-iterator/src/main/java/Week.java) | 7. Collections | `Iterable` / `Iterator` | tests |
-| [Noun–verb analysis + walk-through](../08-program-specification.md#86-exercises)<br>(starter: [library-uml-starter.puml](../plantuml/exercises/library-uml-starter.puml)) | 8. Program Specification | specification → classes → UML; scenario walk-through | self-check (hints in the notes) |
+| [Noun–verb analysis + walk-through](../08-program-specification.md#86-exercises)<br>(starter: [library-uml-starter.puml](../plantuml/exercises/library-uml-starter.puml), [solution](design-solutions.md#chapter-8--specifying-a-library)) | 8. Program Specification | specification → classes → UML; scenario walk-through | self-check (hints in the notes) |
 | [ex15-dependency-inversion](ex15-dependency-inversion/src/main/java/Manager.java) | 9. Design Principles | Dependency Inversion Principle | tests |
 | [ex16-strategy](ex16-strategy/src/main/java/Navigator.java) | 12. Design Patterns | Strategy pattern | tests |
 | [ex17-refactoring](ex17-refactoring/src/main/java/Temperature.java) | 13. Refactoring Techniques | replace constructor with factory method | tests |
